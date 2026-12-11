@@ -6,9 +6,15 @@ An evaluation of two small local LLMs on SQuAD 2.0, with blind human labelling, 
 
 
 
-**Live dashboard:** <YOUR-DASHBOARD-LINK>
+**Live dashboard:** https://answer-audit.onrender.com/ (free hosting, may take about a minute to wake on the first visit)
 
 
+## Dashboard screenshots
+
+![Overview](docs/screenshots/overview.png)
+![Error types](docs/screenshots/error_types.png)
+![Judge vs human](docs/screenshots/judge_vs_human.png)
+![Case browser](docs/screenshots/case_browser.png)
 
 ## Question
 
