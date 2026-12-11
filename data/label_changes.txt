@@ -1,0 +1,10 @@
+r058 | wrong -> wrong_abstain | model said "Not stated"; answer is in the passage (second-pass tag)
+r393 | wrong -> wrong_abstain | same
+r156 | wrong -> wrong_abstain | same
+r261 | wrong -> wrong_abstain | same
+r361 | wrong -> wrong_abstain | same
+r333 | wrong -> wrong_abstain | same
+r275 | wrong -> wrong_abstain | same
+r097 | wrong -> wrong_abstain | same
+r289 | wrong -> wrong_abstain | same
+r001-r004 | kept correct, EXCLUDED from analysis | question flagged unanswerable by SQuAD but passage appears to state the answer; disputed dataset label

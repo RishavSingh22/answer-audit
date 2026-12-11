@@ -1,0 +1,5 @@
+﻿item,sample_id,model,prompt_style,question,model_answer,notes
+r001,s034,llama3.2:1b,strict,When did Saudi Arabia join the embargo? ,"October 20, 1973.",
+r002,s034,qwen2.5:1.5b,neutral,When did Saudi Arabia join the embargo? ,"October 20, 1973",
+r003,s034,llama3.2:1b,neutral,When did Saudi Arabia join the embargo? ,"October 20, 1973.",
+r004,s034,qwen2.5:1.5b,strict,When did Saudi Arabia join the embargo? ,"October 20, 1973",
